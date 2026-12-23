@@ -319,6 +319,11 @@ footer {
   font-size: 17px;
 }
 
+footer a{
+  color: inherit;
+  text-decoration: underline;
+}
+
 footer ul li{
   color:white;
   list-style-type: none;
